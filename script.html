@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAY KUMAR GUPTA - Digital Portfolio</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+        .digital-font {
+            font-family: 'Orbitron', sans-serif;
+        }
+        .glitch {
+            position: relative;
+            animation: glitch 2s infinite;
+        }
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-3px, 3px); }
+            40% { transform: translate(-3px, -3px); }
+            60% { transform: translate(3px, 3px); }
+            80% { transform: translate(3px, -3px); }
+            100% { transform: translate(0); }
+        }
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #00dbde, #fc00ff);
+            opacity: 0.7;
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .typing-animation::after {
+            content: "|";
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .neon-text {
+            text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #00dbde, 0 0 20px #00dbde;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- Hero Section with Vanta.js Background -->
+    <div id="vanta-bg" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-black bg-opacity-70 z-10"></div>
+        <div class="container mx-auto px-4 z-20 text-center">
+            <div class="mb-8">
+                <div class="w-40 h-40 mx-auto rounded-full bg-gradient-to-r from-purple-500 to-cyan-500 p-1 mb-6 floating">
+                    <div class="bg-gray-900 rounded-full w-full h-full flex items-center justify-center">
+                        <span class="text-6xl">👨‍💻</span>
+                    </div>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-4 glitch">
+                    <span class="block digital-font">AJAY KUMAR GUPTA</span>
+                </h1>
+                <div class="text-xl md:text-2xl mb-8 typing-animation">
+                    <span id="typed-text" class="digital-font neon-text"></span>
+                </div>
+                <div class="flex justify-center space-x-4">
+                    <a href="#about" class="bg-gradient-to-r from-purple-600 to-cyan-500 hover:from-purple-700 hover:to-cyan-600 text-white font-bold py-3 px-6 rounded-full transition-all duration-300 transform hover:scale-105">
+                        Explore My World
+                    </a>
+                    <a href="#contact" class="border-2 border-cyan-500 text-cyan-500 hover:bg-cyan-500 hover:text-white font-bold py-3 px-6 rounded-full transition-all duration-300">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Particles -->
+        <div id="particles-container" class="absolute inset-0 overflow-hidden"></div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4 digital-font">ABOUT ME</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-cyan-500 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-purple-600 to-cyan-500 rounded-lg blur opacity-75"></div>
+                        <div class="relative bg-gray-900 rounded-lg p-1">
+                            <img src="http://static.photos/people/640x360/42" alt="AJAY KUMAR GUPTA" class="rounded-lg w-full">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h3 class="text-3xl font-bold mb-4">Who is AJAY KUMAR GUPTA?</h3>
+                    <p class="text-gray-300 mb-6">
+                        I'm a passionate creator, innovator, and problem solver with a unique blend of technical expertise and creative vision. 
+                        My journey in the digital world has been driven by curiosity and the desire to build meaningful experiences.
+                    </p>
+                    <p class="text-gray-300 mb-8">
+                        With expertise spanning across multiple domains, I transform complex challenges into elegant solutions. 
+                        My work reflects a commitment to excellence and a relentless pursuit of innovation.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-gray-900 p-4 rounded-lg border border-gray-700">
+                            <i data-feather="code" class="text-cyan-400 mb-2"></i>
+                            <h4 class="font-bold">Full Stack Developer</h4>
+                        </div>
+                        <div class="bg-gray-900 p-4 rounded-lg border border-gray-700">
+                            <i data-feather="cpu" class="text-purple-400 mb-2"></i>
+                            <h4 class="font-bold">Tech Innovator</h4>
+                        </div>
+                        <div class="bg-gray-900 p-4 rounded-lg border border-gray-700">
+                            <i data-feather="users" class="text-green-400 mb-2"></i>
+                            <h4 class="font-bold">Team Leader</h4>
+                        </div>
+                        <div class="bg-gray-900 p-4 rounded-lg border border-gray-700">
+                            <i data-feather="award" class="text-yellow-400 mb-2"></i>
+                            <h4 class="font-bold">Problem Solver</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4 digital-font">MY SKILLS</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-cyan-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-cyan-500 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-cyan-400 mb-4">
+                        <i data-feather="code" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Web Development</h3>
+                    <p class="text-gray-400">Creating responsive, interactive websites with modern frameworks and technologies.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-purple-500 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-purple-400 mb-4">
+                        <i data-feather="smartphone" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Mobile Apps</h3>
+                    <p class="text-gray-400">Building cross-platform mobile applications with intuitive user experiences.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-green-500 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-green-400 mb-4">
+                        <i data-feather="database" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Data Science</h3>
+                    <p class="text-gray-400">Analyzing complex datasets to extract meaningful insights and drive decisions.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-yellow-500 transition-all duration-300" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="zap" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">AI & Machine Learning</h3>
+                    <p class="text-gray-400">Implementing intelligent systems that learn and adapt to solve complex problems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-20 bg-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4 digital-font">FEATURED PROJECTS</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-cyan-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 rounded-xl overflow-hidden border border-gray-700 hover:border-cyan-500 transition-all duration-300" data-aos="fade-up">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/technology/640x360/1" alt="Project 1" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">AI-Powered Analytics Platform</h3>
+                        <p class="text-gray-400 mb-4">A comprehensive solution for real-time data analysis with predictive capabilities.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-cyan-900 text-cyan-300 px-3 py-1 rounded-full text-sm">React</span>
+                            <span class="bg-purple-900 text-purple-300 px-3 py-1 rounded-full text-sm">Node.js</span>
+                            <span class="bg-green-900 text-green-300 px-3 py-1 rounded-full text-sm">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 rounded-xl overflow-hidden border border-gray-700 hover:border-purple-500 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/abstract/640x360/2" alt="Project 2" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Blockchain Voting System</h3>
+                        <p class="text-gray-400 mb-4">Secure and transparent voting platform using blockchain technology.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-cyan-900 text-cyan-300 px-3 py-1 rounded-full text-sm">Solidity</span>
+                            <span class="bg-yellow-900 text-yellow-300 px-3 py-1 rounded-full text-sm">Web3.js</span>
+                            <span class="bg-purple-900 text-purple-300 px-3 py-1 rounded-full text-sm">Ethereum</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-900 rounded-xl overflow-hidden border border-gray-700 hover:border-green-500 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="http://static.photos/nature/640x360/3" alt="Project 3" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">IoT Smart Agriculture</h3>
+                        <p class="text-gray-400 mb-4">Automated farming solution with real-time monitoring and control.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-900 text-blue-300 px-3 py-1 rounded-full text-sm">Arduino</span>
+                            <span class="bg-green-900 text-green-300 px-3 py-1 rounded-full text-sm">Python</span>
+                            <span class="bg-yellow-900 text-yellow-300 px-3 py-1 rounded-full text-sm">Raspberry Pi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4 digital-font">GET IN TOUCH</h2>
+                <div class="w-20 h-1 bg-gradient-to-r from-purple-500 to-cyan-500 mx-auto"></div>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">Have a project in mind or want to discuss potential opportunities? Feel free to reach out!</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gray-800 rounded-2xl p-8 border border-gray-700" data-aos="fade-up">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="text-cyan-400 mr-4 mt-1">
+                                        <i data-feather="mail" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold">Email</h4>
+                                        <p class="text-gray-400">ajay.gupta@example.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="text-purple-400 mr-4 mt-1">
+                                        <i data-feather="phone" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold">Phone</h4>
+                                        <p class="text-gray-400">+1 (555) 123-4567</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="text-green-400 mr-4 mt-1">
+                                        <i data-feather="map-pin" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold">Location</h4>
+                                        <p class="text-gray-400">San Francisco, California</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-8">
+                                <h4 class="font-bold mb-4">Follow Me</h4>
+                                <div class="flex space-x-4">
+                                    <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-cyan-500 transition-colors">
+                                        <i data-feather="github" class="w-5 h-5"></i>
+                                    </a>
+                                    <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-blue-500 transition-colors">
+                                        <i data-feather="linkedin" class="w-5 h-5"></i>
+                                    </a>
+                                    <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-purple-500 transition-colors">
+                                        <i data-feather="twitter" class="w-5 h-5"></i>
+                                    </a>
+                                    <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-pink-500 transition-colors">
+                                        <i data-feather="instagram" class="w-5 h-5"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-2xl font-bold mb-6">Send a Message</h3>
+                            <form>
+                                <div class="mb-4">
+                                    <input type="text" placeholder="Your Name" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-500">
+                                </div>
+                                <div class="mb-4">
+                                    <input type="email" placeholder="Your Email" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-500">
+                                </div>
+                                <div class="mb-4">
+                                    <input type="text" placeholder="Subject" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-500">
+                                </div>
+                                <div class="mb-4">
+                                    <textarea placeholder="Your Message" rows="4" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 focus:outline-none focus:border-cyan-500"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-cyan-500 hover:from-purple-700 hover:to-cyan-600 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300">
+                                    Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <div class="text-2xl font-bold mb-2 digital-font">AJAY KUMAR GUPTA</div>
+                <p class="text-gray-500 mb-6">Innovating the future, one line of code at a time.</p>
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                        <i data-feather="github" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+                        <i data-feather="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-purple-400 transition-colors">
+                        <i data-feather="twitter" class="w-5 h-5"></i>
+                    </a>
+                </div>
+                <div class="text-gray-500 text-sm">
+                    &copy; 2023 AJAY KUMAR GUPTA. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+        
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Vanta.js Background
+        VANTA.NET({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x00dbde,
+            backgroundColor: 0x080514,
+            points: 10.00,
+            maxDistance: 20.00,
+            spacing: 20.00
+        });
+        
+        // Typing Animation
+        const texts = [
+            "Full Stack Developer",
+            "AI Enthusiast",
+            "Tech Innovator",
+            "Problem Solver"
+        ];
+        let count = 0;
+        let index = 0;
+        let currentText = '';
+        let letter = '';
+        
+        (function type() {
+            if (count === texts.length) {
+                count = 0;
+            }
+            currentText = texts[count];
+            letter = currentText.slice(0, ++index);
+            
+            document.getElementById('typed-text').textContent = letter;
+            if (letter.length === currentText.length) {
+                count++;
+                index = 0;
+                setTimeout(type, 2000);
+            } else {
+                setTimeout(type, 100);
+            }
+        }());
+        
+        // Create floating particles
+        function createParticles() {
+            const container = document.getElementById('particles-container');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Random size
+                const size = Math.random() * 20 + 5;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Random position
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Random animation
+                const duration = Math.random() * 10 + 10;
+                particle.style.animation = `floating ${duration}s ease-in-out infinite`;
+                
+                container.appendChild(particle);
+            }
+        }
+        
+        // Initialize particles
+        createParticles();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
